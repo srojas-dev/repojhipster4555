@@ -1,0 +1,30 @@
+{
+  "generator-jhipster": {
+    "applicationType": "microservice",
+    "authManagement": false,
+    "authType": "oauth2",
+    "authenticationType": "oauth2",
+    "baseName": "asdasdd",
+    "clientFramework": "react",
+    "creationTimestamp": 1770989536872,
+    "dataBaseName": "asdasdd",
+    "databaseType": "mongodb",
+    "devDatabaseType": "mongodb",
+    "devServerPort": 9060,
+    "enableHibernateCache": false,
+    "enableTranslation": false,
+    "entities": [],
+    "frontFramework": "react",
+    "internalization": false,
+    "javaPackageName": "e.e.e",
+    "jhipsterVersion": "8.1.0",
+    "jwtSecretKey": "N2E3OGYyYWY2NDUwYWQ4N2I4NTZiNWQzNjYxZWM1Y2VhZTA3NDkzZjA5OTJiYjM0ODlmMmEzYWIzNjk4NWIwY2M1YzllMmRiODE5OTUxMzY2Y2NjZDNmOTFiMDczODZhYmM5NzYzY2FkM2RiOTI5ZDkyNzc0YmY1OThmZmQ1ZTI=",
+    "languages": [
+      "cs"
+    ],
+    "nativeLanguage": "cs",
+    "packageName": "e.e.e",
+    "prodDatabaseType": "mongodb",
+    "skipUserManagement": true
+  }
+}
